@@ -1,31 +1,38 @@
 {
   "version": "1",
-  "updatedAt": "2026-11-25T17:57:13.832Z",
+  "updatedAt": "2026-11-29T16:20:34.772Z",
   "plugins": [
     {
       "id": "editor",
       "name": "编辑器",
-      "version": "1.0.33",
+      "version": "1.0.34",
       "description": "Monaco 代码编辑器——语法高亮、智能提示、Diff 对比",
       "author": {
         "name": "Encaron"
       },
-      "icon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.33/resources/icon.svg",
+      "icon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.34/resources/icon.svg",
       "iconSource": "url",
-      "minAppVersion": "0.2.13",
+      "minAppVersion": "0.2.67",
       "category": "development",
       "categories": [
         "code-editing"
       ],
-      "readmeUrl": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.33/README.md",
+      "readmeUrl": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.34/README.md",
       "readmeLocales": {
-        "zh": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.33/README.md",
-        "en": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.33/docs/readme/en.md"
+        "zh": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.34/README.md",
+        "en": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.34/docs/readme/en.md"
       },
-      "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-editor/releases/download/v1.0.33/editor.linkdesk-plugin",
-      "size": 8663100,
-      "publishedAt": "2026-11-25T17:57:13.832Z",
+      "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-editor/releases/download/v1.0.34/editor.linkdesk-plugin",
+      "size": 8662770,
+      "publishedAt": "2026-11-29T16:20:34.772Z",
       "versions": [
+        {
+          "version": "1.0.34",
+          "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-editor/releases/download/v1.0.34/editor.linkdesk-plugin",
+          "publishedAt": "2026-11-29T16:20:34.772Z",
+          "changelog": "- 命令分组声明补齐（照归一台账 v2）：1 条命令逐条补 `category` 二级分组（编辑器 1）；组名英译住 `i18n/en.json`（宿主解析纪律）。\n- `minAppVersion` 0.2.13 → 0.2.67（零兼容口径，随最新壳版）。",
+          "sha256": "5906bf0e6e73cbb2012f1e81461a79dfaf4f001036901a1c5dd5ec16853331a0"
+        },
         {
           "version": "1.0.33",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-editor/releases/download/v1.0.33/editor.linkdesk-plugin",
@@ -56,8 +63,7 @@
         {
           "version": "1.0.28",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-editor/releases/download/v1.0.28/editor.linkdesk-plugin",
-          "publishedAt": "2026-11-23T16:40:02.922Z",
-          "changelog": "- **i18n 收口**：命令/设置等 manifest 显示文本补齐英文；宿主按插件命名空间解析显示文本（市场/命令面板/菜单不再自己 t() 插件数据）。\n- **README 多语言**：新增 `docs/readme/en.md`，`plugin.json` 声明 `readme.locales`（zh→README.md，en→docs/readme/en.md）；共享图仍住 `resources/`。"
+          "publishedAt": "2026-11-23T16:40:02.922Z"
         },
         {
           "version": "1.0.27",
