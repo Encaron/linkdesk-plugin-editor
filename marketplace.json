@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "updatedAt": "2026-11-29T16:20:34.772Z",
+  "updatedAt": "2026-11-29T16:41:47.421Z",
   "plugins": [
     {
       "id": "editor",
@@ -12,7 +12,7 @@
       },
       "icon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-editor/v1.0.34/resources/icon.svg",
       "iconSource": "url",
-      "minAppVersion": "0.2.67",
+      "minAppVersion": "0.2.68",
       "category": "development",
       "categories": [
         "code-editing"
@@ -24,14 +24,14 @@
       },
       "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-editor/releases/download/v1.0.34/editor.linkdesk-plugin",
       "size": 8662770,
-      "publishedAt": "2026-11-29T16:20:34.772Z",
+      "publishedAt": "2026-11-29T16:41:47.421Z",
       "versions": [
         {
           "version": "1.0.34",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-editor/releases/download/v1.0.34/editor.linkdesk-plugin",
-          "publishedAt": "2026-11-29T16:20:34.772Z",
+          "publishedAt": "2026-11-29T16:41:47.421Z",
           "changelog": "- 命令分组声明补齐（照归一台账 v2）：1 条命令逐条补 `category` 二级分组（编辑器 1）；组名英译住 `i18n/en.json`（宿主解析纪律）。\n- `minAppVersion` 0.2.13 → 0.2.67（零兼容口径，随最新壳版）。",
-          "sha256": "5906bf0e6e73cbb2012f1e81461a79dfaf4f001036901a1c5dd5ec16853331a0"
+          "sha256": "34d85c3ce97dac8b96a025816ab2dd7058db12aff7c12cae34ca8fc54d8efbd1"
         },
         {
           "version": "1.0.33",
